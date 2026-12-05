@@ -1,5 +1,7 @@
 # tactile-map-generator-rs
 
+[![ci](https://github.com/andrew-myers-collab/tactile-map-generator-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/tactile-map-generator-rs/actions/workflows/ci.yml)
+
 A Rust port of `tactile-map-generator` (Python). It has the same rules, rule IDs, messages, rounding, and
 exit codes, and it gives the same reports on the same synthetic plans. No crates: the standard library only.
 
