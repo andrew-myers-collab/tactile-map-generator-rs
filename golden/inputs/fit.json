@@ -1,0 +1,4 @@
+{"title": "Fit Me", "walls": [[[0,0],[30,0],[30,12],[0,12],[0,0]], [[15,0],[15,5]], [[15,7],[15,12]]],
+ "routes": [[[3,6],[27,6]]],
+ "rooms": [{"label": "West Wing", "at": [7, 9], "abbr": "ww"}, {"label": "East Wing 2", "at": [22, 9], "abbr": "e2"}],
+ "symbols": [{"type": "restroom", "at": [7, 2.5]}, {"type": "stairs", "at": [24, 2.5]}]}

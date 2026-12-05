@@ -1,0 +1,15 @@
+messy: input not usable, 14 errors, 0 warnings
+TAC007 error: title must be text
+TAC007 error: scale 'big' is not a number from 2 to 50
+TAC007 error: wall 2 has 0 point (need 2 or more)
+TAC007 error: wall 3 has a point that is not [x, y]
+TAC007 error: wall 4 has a point that is not [x, y]
+TAC007 error: 'routes' must be a list of polylines
+TAC007 error: room 1 abbr must be 1 to 3 characters
+TAC007 error: room 2 has an empty label
+TAC007 error: room 3 label: unsupported character 'é' at position 4
+TAC007 error: room 4 needs a label and 'at' [x, y]
+TAC007 error: room 5 abbr must be 1 to 3 characters
+TAC007 error: symbol 2 has unknown type None
+TAC007 error: symbol 3 needs 'type' and 'at' [x, y]
+TAC007 error: symbol 4 has unknown type 'lift'

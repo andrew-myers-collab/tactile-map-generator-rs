@@ -1,0 +1,31 @@
+bad: input not usable, 3 errors, 0 warnings
+    TAC007 error: wall 2 has 1 point (need 2 or more)
+    TAC007 error: room 1 label: unsupported character '@' at position 6
+    TAC007 error: symbol 1 has unknown type 'escalator'
+center: scale 10.0 mm/m, plate 280 x 215 mm, 5 walls, 1 route, 5 symbols, 5 labels (1 in key), 0 errors, 1 warning
+crowded: scale 10.0 mm/m, plate 280 x 215 mm, 3 walls, 0 routes, 0 symbols, 14 labels (5 in key), 7 errors, 6 warnings
+    TAC009 warning: 14 room labels and 0 symbols (limits 12 and 10); map may be cluttered
+    TAC005 error: label 'Exam Room 2' and its abbreviation do not fit near (70.0, 50.0) mm on the map
+    TAC005 error: label 'Exam Room 3' and its abbreviation do not fit near (100.0, 50.0) mm on the map
+    TAC005 error: label 'Exam Room 4' and its abbreviation do not fit near (130.0, 50.0) mm on the map
+    TAC004 warning: label 'Exam Room 5' replaced by 'e5' (see key) near (160.0, 50.0) mm on the map
+    TAC004 warning: label 'Exam Room 6' replaced by 'e6' (see key) near (190.0, 50.0) mm on the map
+    TAC004 warning: label 'Exam Room 7' replaced by 'e7' (see key) near (220.0, 50.0) mm on the map
+    TAC005 error: label 'Exam Room 9' and its abbreviation do not fit near (70.0, 100.0) mm on the map
+    TAC005 error: label 'Exam Room 10' and its abbreviation do not fit near (100.0, 100.0) mm on the map
+    TAC005 error: label 'Exam Room 11' and its abbreviation do not fit near (130.0, 100.0) mm on the map
+    TAC004 warning: label 'Exam Room 12' replaced by 'e12' (see key) near (160.0, 100.0) mm on the map
+    TAC005 error: label 'Exam Room 13' and its abbreviation do not fit near (190.0, 100.0) mm on the map
+    TAC004 warning: label 'Exam Room 14' replaced by 'e14' (see key) near (220.0, 100.0) mm on the map
+simple: scale 16.0 mm/m, plate 280 x 215 mm, 3 walls, 1 route, 0 symbols, 2 labels (0 in key), 0 errors, 0 warnings
+symbol_clash: scale 10.0 mm/m, plate 280 x 215 mm, 1 wall, 0 routes, 2 symbols, 0 labels (0 in key), 1 error, 0 warnings
+    TAC006 error: stairs and elevator symbols are closer than 3.0 mm near (60.0, 50.0) mm on the map
+tight: scale 10.0 mm/m, plate 280 x 215 mm, 4 walls, 0 routes, 0 symbols, 0 labels (0 in key), 1 error, 1 warning
+    TAC003 warning: wall segment 2.0 mm long (min 3.0) near (60.0, 51.0) mm on the map
+    TAC002 error: lines 1.5 mm apart (need 3.0) near (30.0, 30.8) mm on the map
+too_big: scale 50.0 mm/m, plate 280 x 215 mm, 1 wall, 0 routes, 0 symbols, 1 label (0 in key), 1 error, 0 warnings
+    TAC001 error: drawing needs 1020.0 x 531.6 mm at scale 50 mm/m; plate is 280 x 215 mm
+transform: input not usable, 1 error, 1 warning
+    TAC007 error: SVG <g> has a transform attribute (not supported)
+    TAC008 warning: SVG element <circle> is not supported (skipped)
+8 samples, 2 built, 6 with errors

@@ -1,0 +1,19 @@
+{
+  "plan": "center",
+  "scale": 10.0,
+  "plate": [
+    200.0,
+    150.0
+  ],
+  "errors": 1,
+  "warnings": 0,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC001",
+      "severity": "error",
+      "message": "drawing needs 220.0 x 171.6 mm at scale 10 mm/m; plate is 200 x 150 mm",
+      "at": null
+    }
+  ]
+}

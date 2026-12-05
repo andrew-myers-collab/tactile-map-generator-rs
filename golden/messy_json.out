@@ -1,0 +1,97 @@
+{
+  "plan": "messy",
+  "scale": null,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 14,
+  "warnings": 0,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "title must be text",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "scale 'big' is not a number from 2 to 50",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "wall 2 has 0 point (need 2 or more)",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "wall 3 has a point that is not [x, y]",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "wall 4 has a point that is not [x, y]",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "'routes' must be a list of polylines",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 1 abbr must be 1 to 3 characters",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 2 has an empty label",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 3 label: unsupported character '\u00e9' at position 4",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 4 needs a label and 'at' [x, y]",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 5 abbr must be 1 to 3 characters",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "symbol 2 has unknown type None",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "symbol 3 needs 'type' and 'at' [x, y]",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "symbol 4 has unknown type 'lift'",
+      "at": null
+    }
+  ]
+}

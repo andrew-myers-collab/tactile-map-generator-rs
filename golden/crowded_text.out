@@ -1,0 +1,20 @@
+crowded: scale 10.0 mm/m, plate 280 x 215 mm, 3 walls, 0 routes, 0 symbols, 14 labels (5 in key), 7 errors, 6 warnings
+TAC009 warning: 14 room labels and 0 symbols (limits 12 and 10); map may be cluttered
+TAC005 error: label 'Exam Room 2' and its abbreviation do not fit near (70.0, 50.0) mm on the map
+TAC005 error: label 'Exam Room 3' and its abbreviation do not fit near (100.0, 50.0) mm on the map
+TAC005 error: label 'Exam Room 4' and its abbreviation do not fit near (130.0, 50.0) mm on the map
+TAC004 warning: label 'Exam Room 5' replaced by 'e5' (see key) near (160.0, 50.0) mm on the map
+TAC004 warning: label 'Exam Room 6' replaced by 'e6' (see key) near (190.0, 50.0) mm on the map
+TAC004 warning: label 'Exam Room 7' replaced by 'e7' (see key) near (220.0, 50.0) mm on the map
+TAC005 error: label 'Exam Room 9' and its abbreviation do not fit near (70.0, 100.0) mm on the map
+TAC005 error: label 'Exam Room 10' and its abbreviation do not fit near (100.0, 100.0) mm on the map
+TAC005 error: label 'Exam Room 11' and its abbreviation do not fit near (130.0, 100.0) mm on the map
+TAC004 warning: label 'Exam Room 12' replaced by 'e12' (see key) near (160.0, 100.0) mm on the map
+TAC005 error: label 'Exam Room 13' and its abbreviation do not fit near (190.0, 100.0) mm on the map
+TAC004 warning: label 'Exam Room 14' replaced by 'e14' (see key) near (220.0, 100.0) mm on the map
+Key:
+  e5 = Exam Room 5
+  e6 = Exam Room 6
+  e7 = Exam Room 7
+  e12 = Exam Room 12
+  e14 = Exam Room 14

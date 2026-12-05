@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800">
+  <rect x="0" y="0" width="1000" height="800" fill="none" stroke="black"/>
+  <g transform="translate(100,0)">
+    <line x1="400" y1="0" x2="400" y2="300" stroke="black"/>
+  </g>
+  <circle cx="200" cy="200" r="50"/>
+  <text x="250" y="600" data-abbr="st">Studio</text>
+</svg>

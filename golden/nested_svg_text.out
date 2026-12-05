@@ -1,0 +1,4 @@
+nested: input not usable, 1 error, 2 warnings
+TAC008 warning: SVG element <path> is not supported (skipped)
+TAC008 warning: SVG element <tspan> is not supported (skipped)
+TAC007 error: title: unsupported character '&' at position 8

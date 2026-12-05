@@ -1,0 +1,31 @@
+{
+  "plan": "bad",
+  "scale": null,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 3,
+  "warnings": 0,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "wall 2 has 1 point (need 2 or more)",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "room 1 label: unsupported character '@' at position 6",
+      "at": null
+    },
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "symbol 1 has unknown type 'escalator'",
+      "at": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"title": "Crowded Clinic", "scale": 10, "walls": [[[0, 0], [24, 0], [24, 14], [0, 14], [0, 0]], [[0, 6.5], [10, 6.5]], [[14, 6.5], [24, 6.5]]], "routes": [], "rooms": [
+  {"label": "Exam Room 1", "at": [3, 4], "abbr": "e1"}, 
+  {"label": "Exam Room 2", "at": [6, 4], "abbr": "e2"}, 
+  {"label": "Exam Room 3", "at": [9, 4], "abbr": "e3"}, 
+  {"label": "Exam Room 4", "at": [12, 4], "abbr": "e4"}, 
+  {"label": "Exam Room 5", "at": [15, 4], "abbr": "e5"}, 
+  {"label": "Exam Room 6", "at": [18, 4], "abbr": "e6"}, 
+  {"label": "Exam Room 7", "at": [21, 4], "abbr": "e7"}, 
+  {"label": "Exam Room 8", "at": [3, 9], "abbr": "e8"}, 
+  {"label": "Exam Room 9", "at": [6, 9], "abbr": "e9"}, 
+  {"label": "Exam Room 10", "at": [9, 9], "abbr": "e10"}, 
+  {"label": "Exam Room 11", "at": [12, 9], "abbr": "e11"}, 
+  {"label": "Exam Room 12", "at": [15, 9], "abbr": "e12"}, 
+  {"label": "Exam Room 13", "at": [18, 9], "abbr": "e13"}, 
+  {"label": "Exam Room 14", "at": [21, 9], "abbr": "e14"}],
+ "symbols": []}

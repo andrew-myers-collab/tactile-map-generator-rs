@@ -1,0 +1,25 @@
+{
+  "plan": "transform",
+  "scale": null,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 1,
+  "warnings": 1,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC007",
+      "severity": "error",
+      "message": "SVG <g> has a transform attribute (not supported)",
+      "at": null
+    },
+    {
+      "code": "TAC008",
+      "severity": "warning",
+      "message": "SVG element <circle> is not supported (skipped)",
+      "at": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+fit: scale 5.0 mm/m, plate 280 x 215 mm, 3 walls, 1 route, 2 symbols, 2 labels (2 in key), 0 errors, 2 warnings
+TAC004 warning: label 'West Wing' replaced by 'ww' (see key) near (45.0, 55.0) mm on the map
+TAC004 warning: label 'East Wing 2' replaced by 'e2' (see key) near (120.0, 55.0) mm on the map
+Key:
+  ww = West Wing
+  e2 = East Wing 2

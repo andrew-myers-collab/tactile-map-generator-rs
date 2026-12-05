@@ -1,0 +1,28 @@
+# name|args (space separated). Each case has golden/<name>.out (stdout) and golden/<name>.code (exit code).
+center_json|check golden/inputs/center.json --format json
+center_text|check golden/inputs/center.json
+tight_json|check golden/inputs/tight.json --format json
+tight_text|check golden/inputs/tight.json
+bad_json|check golden/inputs/bad.json --format json
+bad_text|check golden/inputs/bad.json
+too_big_json|check golden/inputs/too_big.json --format json
+too_big_text|check golden/inputs/too_big.json
+crowded_json|check golden/inputs/crowded.json --format json
+crowded_text|check golden/inputs/crowded.json
+symbol_clash_json|check golden/inputs/symbol_clash.json --format json
+simple_svg_json|check golden/inputs/simple.svg --format json
+simple_svg_text|check golden/inputs/simple.svg
+transform_svg_json|check golden/inputs/transform.svg --format json
+transform_svg_text|check golden/inputs/transform.svg
+messy_json|check golden/inputs/messy.json --format json
+messy_text|check golden/inputs/messy.json
+fit_json|check golden/inputs/fit.json --format json
+fit_text|check golden/inputs/fit.json
+nested_svg_text|check golden/inputs/nested.svg
+center_nls_small|check golden/inputs/center.json --preset nls-800 --plate 200x150 --format json
+center_ukaaf_scale|check golden/inputs/center.json --preset ukaaf-b008 --scale 12.5
+crowded_gap2|check golden/inputs/crowded.json --min-gap 2.0 --scale 9 --format json
+fit_scale5|check golden/inputs/fit.json --scale=5 --min-gap=4.5
+import_simple|import-svg golden/inputs/simple.svg -o target/golden-import-simple.json
+import_nested|import-svg golden/inputs/nested.svg -o target/golden-import-nested.json --units-per-m 50
+import_transform|import-svg golden/inputs/transform.svg -o target/golden-import-transform.json

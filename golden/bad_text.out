@@ -1,0 +1,4 @@
+bad: input not usable, 3 errors, 0 warnings
+TAC007 error: wall 2 has 1 point (need 2 or more)
+TAC007 error: room 1 label: unsupported character '@' at position 6
+TAC007 error: symbol 1 has unknown type 'escalator'

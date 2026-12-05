@@ -1,0 +1,31 @@
+{
+  "plan": "tight",
+  "scale": 10.0,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 1,
+  "warnings": 1,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC003",
+      "severity": "warning",
+      "message": "wall segment 2.0 mm long (min 3.0)",
+      "at": [
+        60.0,
+        51.0
+      ]
+    },
+    {
+      "code": "TAC002",
+      "severity": "error",
+      "message": "lines 1.5 mm apart (need 3.0)",
+      "at": [
+        30.0,
+        30.75
+      ]
+    }
+  ]
+}

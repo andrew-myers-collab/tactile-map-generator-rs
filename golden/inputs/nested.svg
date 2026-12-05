@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- synthetic test plan -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+  <title>Nested &amp; Odd</title>
+  <g id="walls">
+    <polygon points="0,0 1200,0 1200,800 0,800"/>
+    <line x1="600" y1="0" x2="600" y2="350"/>
+    <line x1="600" y1="450" x2="600" y2="800"/>
+  </g>
+  <polyline points="100,700 100,400 1000,400" class="path route"/>
+  <path d="M0 0 L10 10"/>
+  <text x="300" y="200" data-abbr="nw">North <tspan>West</tspan></text>
+  <text x="900" y="200">East</text>
+</svg>

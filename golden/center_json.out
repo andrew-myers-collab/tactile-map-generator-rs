@@ -1,0 +1,27 @@
+{
+  "plan": "center",
+  "scale": 10.0,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 0,
+  "warnings": 1,
+  "key": [
+    {
+      "abbr": "sc",
+      "label": "Storage Closet"
+    }
+  ],
+  "findings": [
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Storage Closet' replaced by 'sc' (see key)",
+      "at": [
+        180.0,
+        130.0
+      ]
+    }
+  ]
+}

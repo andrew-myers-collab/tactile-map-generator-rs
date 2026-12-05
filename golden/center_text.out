@@ -1,0 +1,4 @@
+center: scale 10.0 mm/m, plate 280 x 215 mm, 5 walls, 1 route, 5 symbols, 5 labels (1 in key), 0 errors, 1 warning
+TAC004 warning: label 'Storage Closet' replaced by 'sc' (see key) near (180.0, 130.0) mm on the map
+Key:
+  sc = Storage Closet

@@ -1,0 +1,148 @@
+{
+  "plan": "crowded",
+  "scale": 9.0,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 7,
+  "warnings": 6,
+  "key": [
+    {
+      "abbr": "e5",
+      "label": "Exam Room 5"
+    },
+    {
+      "abbr": "e6",
+      "label": "Exam Room 6"
+    },
+    {
+      "abbr": "e7",
+      "label": "Exam Room 7"
+    },
+    {
+      "abbr": "e12",
+      "label": "Exam Room 12"
+    },
+    {
+      "abbr": "e14",
+      "label": "Exam Room 14"
+    }
+  ],
+  "findings": [
+    {
+      "code": "TAC009",
+      "severity": "warning",
+      "message": "14 room labels and 0 symbols (limits 12 and 10); map may be cluttered",
+      "at": null
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 2' and its abbreviation do not fit",
+      "at": [
+        64.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 3' and its abbreviation do not fit",
+      "at": [
+        91.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 4' and its abbreviation do not fit",
+      "at": [
+        118.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Exam Room 5' replaced by 'e5' (see key)",
+      "at": [
+        145.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Exam Room 6' replaced by 'e6' (see key)",
+      "at": [
+        172.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Exam Room 7' replaced by 'e7' (see key)",
+      "at": [
+        199.0,
+        46.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 9' and its abbreviation do not fit",
+      "at": [
+        64.0,
+        91.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 10' and its abbreviation do not fit",
+      "at": [
+        91.0,
+        91.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 11' and its abbreviation do not fit",
+      "at": [
+        118.0,
+        91.0
+      ]
+    },
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Exam Room 12' replaced by 'e12' (see key)",
+      "at": [
+        145.0,
+        91.0
+      ]
+    },
+    {
+      "code": "TAC005",
+      "severity": "error",
+      "message": "label 'Exam Room 13' and its abbreviation do not fit",
+      "at": [
+        172.0,
+        91.0
+      ]
+    },
+    {
+      "code": "TAC004",
+      "severity": "warning",
+      "message": "label 'Exam Room 14' replaced by 'e14' (see key)",
+      "at": [
+        199.0,
+        91.0
+      ]
+    }
+  ]
+}

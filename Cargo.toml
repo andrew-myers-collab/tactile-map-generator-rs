@@ -1,0 +1,17 @@
+[package]
+name = "tactile-map-generator-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Spacing and clutter checks for raised-line tactile maps with braille labels (Rust port of tactile-map-generator)."
+publish = false
+
+[lib]
+name = "tactmap"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tactmap"
+path = "src/main.rs"
+
+[dependencies]

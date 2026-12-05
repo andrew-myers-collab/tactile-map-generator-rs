@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <title>Simple Suite</title>
+  <rect x="0" y="0" width="1600" height="1000" fill="none" stroke="black"/>
+  <line x1="800" y1="0" x2="800" y2="400" stroke="black"/>
+  <line x1="800" y1="600" x2="800" y2="1000" stroke="black"/>
+  <polyline points="200,900 200,500 1300,500" class="route" stroke="blue" stroke-dasharray="8 6" fill="none"/>
+  <text x="400" y="250" data-abbr="of">Office</text>
+  <text x="1200" y="250" data-abbr="lb">Lab</text>
+</svg>

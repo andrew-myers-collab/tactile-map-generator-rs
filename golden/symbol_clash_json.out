@@ -1,0 +1,22 @@
+{
+  "plan": "symbol_clash",
+  "scale": 10.0,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 1,
+  "warnings": 0,
+  "key": [],
+  "findings": [
+    {
+      "code": "TAC006",
+      "severity": "error",
+      "message": "stairs and elevator symbols are closer than 3.0 mm",
+      "at": [
+        60.0,
+        50.0
+      ]
+    }
+  ]
+}

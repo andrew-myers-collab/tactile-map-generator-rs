@@ -1,0 +1,12 @@
+{
+  "plan": "fit",
+  "scale": 8.5,
+  "plate": [
+    280.0,
+    215.0
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "key": [],
+  "findings": []
+}

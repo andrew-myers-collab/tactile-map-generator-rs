@@ -1,0 +1,10 @@
+{"title": "Demo Center", "scale": 10,
+ "walls": [[[0,0],[20,0],[20,14],[0,14],[0,0]], [[8,0],[8,6]], [[8,8.5],[8,14]],
+           [[8,10],[20,10]], [[14,10],[14,14]]],
+ "routes": [[[2,1],[2,7],[14,7]]],
+ "rooms": [{"label": "Lobby", "at": [4, 10], "abbr": "lb"}, {"label": "Hall", "at": [14, 4], "abbr": "hl"},
+           {"label": "Cafe", "at": [5.5, 4.5], "abbr": "cf"}, {"label": "Office", "at": [11, 12], "abbr": "of"},
+           {"label": "Storage Closet", "at": [17, 12], "abbr": "sc"}],
+ "symbols": [{"type": "entrance", "at": [3.2, 0.8]}, {"type": "you_are_here", "at": [3.2, 2.5]},
+             {"type": "stairs", "at": [18, 2]}, {"type": "elevator", "at": [18, 5]},
+             {"type": "restroom", "at": [11, 8.5]}]}

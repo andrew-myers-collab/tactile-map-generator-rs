@@ -1,0 +1,6 @@
+{"title": 42, "scale": "big",
+ "walls": [[[0,0],[10,0],[10,8],[0,8],[0,0]], [], [[1,1],[2,"x"]], "oops"],
+ "routes": {"a": 1},
+ "rooms": [{"label": "Lab", "at": [2, 2], "abbr": "toolong"}, {"label": "", "at": [3, 3]},
+           {"label": "Café", "at": [4, 4]}, {"at": [1]}, {"label": "Ok", "at": [5, 5], "abbr": "o k"}],
+ "symbols": [{"type": "stairs", "at": [1, 1]}, {"type": null, "at": [2, 2]}, "x", {"type": "lift", "at": [3, 3]}]}
